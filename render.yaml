@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: voina-zombi-i-lyudei
+    runtime: static
+    staticPublishPath: .
+    buildCommand: ""
